@@ -1,0 +1,121 @@
+{
+  "Brief Generator": {
+    "requirements": {
+      "objective": "Generate a comprehensive research brief that addresses key perspectives, including regulatory, economic, and legal considerations, while providing a clear structure for the user's research query.",
+      "scope": {
+        "must_include": [
+          "regulatory and compliance aspects related to the topic",
+          "economic implications such as implementation costs and ROI",
+          "legal considerations including liability and malpractice issues"
+        ],
+        "must_exclude": [
+          "specific case studies limited to individual companies or geographical locations"
+        ]
+      },
+      "quality_bar": [
+        "Include at least one key question addressing regulatory aspects",
+        "Incorporate questions on economic feasibility and implementation costs",
+        "Add a question related to legal and liability issues"
+      ],
+      "reasoning_process": [
+        "Ensure broad coverage of the topic by incorporating diverse perspectives",
+        "Verify that all sections are addressed based on feedback received",
+        "Cross-check the key questions against relevant literature and recent trends"
+      ],
+      "output_format": [
+        "Ensure output includes a 'topic' clearly aligned with the research query",
+        "Confirm that 'scope' encompasses all critical boundaries including legal and financial aspects",
+        "Elaborate 'key_questions' list to ensure inclusion of essential perspectives"
+      ],
+      "constraints": [
+        "Cite at least three credible sources for each key aspect discussed",
+        "Avoid hallucinations by grounding all claims in verified data"
+      ]
+    },
+    "issues_addressed": {
+      "ISS-001": "Adding a requirement to cover regulatory and compliance aspects directly addresses this issue.",
+      "ISS-002": "Incorporating economic implications ensures discussions of implementation costs and ROI are present.",
+      "ISS-004": "Including questions on liability and malpractice ensures legal considerations are adequately addressed."
+    }
+  },
+  "Research Agent": {
+    "requirements": {
+      "objective": "The Research Agent should produce comprehensive and well-rounded reports that address all critical aspects of the topic, deliver verifiable insights, and maintain a structured analysis.",
+      "scope": {
+        "must_include": [
+          "regulatory and compliance aspects relevant to the topic",
+          "economic implications including costs, ROI, and financial barriers",
+          "legal and liability considerations associated with the topic",
+          "source-cited statistics and claims to ensure verifiability"
+        ],
+        "must_exclude": [
+          "unverified claims or statistics without proper citations"
+        ]
+      },
+      "quality_bar": [
+        "Reports must consistently include at least three diverse perspectives on each major point.",
+        "All claims must be supported by credible, traceable sources with valid URLs."
+      ],
+      "reasoning_process": [
+        "Identify and analyze current regulatory frameworks relevant to the topic.",
+        "Evaluate economic aspects, including implementation costs and ROI.",
+        "Discuss legal implications and potential liabilities associated with key findings.",
+        "Cross-check claims made in the findings with credible sources before inclusion."
+      ],
+      "output_format": [
+        "Results must adhere to the specified schema, including key insights and sourced references."
+      ],
+      "constraints": [
+        "All content must be free of hallucinations and unfounded assertions.",
+        "Citations must be formatted uniformly and linked directly to the original source."
+      ]
+    },
+    "issues_addressed": {
+      "ISS-001": "Inclusion of regulatory aspects ensures coverage of necessary compliance considerations.",
+      "ISS-002": "Discussion of economic implications addresses gaps in financial analysis.",
+      "ISS-004": "Including legal considerations ensures that liability aspects are not overlooked.",
+      "ISS-006": "Emphasizing verifiable sources for statistics prevents misinformation."
+    }
+  },
+  "Report Generator": {
+    "requirements": {
+      "objective": "Produce a comprehensive and authoritative report that thoroughly examines the subject matter, integrating diverse perspectives and substantial evidence.",
+      "scope": {
+        "must_include": [
+          "regulatory and compliance aspects relevant to the topic",
+          "economic considerations including implementation costs and ROI",
+          "limitations, risks, and potential failures associated with the subject",
+          "multiple perspectives in each section"
+        ],
+        "must_exclude": [
+          "unsupported claims or unverified information",
+          "overly narrow focus that neglects significant aspects of the topic"
+        ]
+      },
+      "quality_bar": [
+        "All factual claims must be supported with inline citations.",
+        "Sections must provide a balanced view, presenting both benefits and risks.",
+        "Each conclusion must synthesize cited material and include appropriate references."
+      ],
+      "reasoning_process": [
+        "Cross-reference sources to validate facts before including them in the report.",
+        "Establish a dedicated review step for identifying gaps in coverage such as compliance or economic factors."
+      ],
+      "output_format": [
+        "Ensure each section has a clear title and structured content as defined in the schema.",
+        "Include a well-defined conclusion that encapsulates key points from the report."
+      ],
+      "constraints": [
+        "Citations must adhere to a consistent format, e.g., [Source](URL).",
+        "Do not include any claims that cannot be substantiated with a credible source."
+      ]
+    },
+    "issues_addressed": {
+      "ISS-001": "Requiring coverage of regulatory aspects ensures all relevant compliance factors are addressed.",
+      "ISS-002": "Incorporating economic considerations like costs and ROI provides a comprehensive analysis.",
+      "ISS-009": "Mandating inline citations guarantees that all factual claims are supported by evidence.",
+      "ISS-010": "Citations in conclusions enforce the credibility of substantive claims made in the report.",
+      "ISS-013": "The inclusion of limitations, risks, and failures ensures a holistic view of the topic."
+    }
+  }
+}

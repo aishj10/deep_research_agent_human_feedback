@@ -1,0 +1,9 @@
+{
+  "query": "What are the benefits and risks of remote work?",
+  "timestamp": "2026-02-06T17:30:03.234545",
+  "prompt": {
+    "file": "v1.yaml",
+    "version": "v1",
+    "description": "Original baseline prompts"
+  }
+}

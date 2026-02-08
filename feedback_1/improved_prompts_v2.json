@@ -1,0 +1,216 @@
+{
+  "base_version": "v1",
+  "new_version": "v2",
+  "prompts": {
+    "BRIEF_GENERATION_PROMPT": {
+      "component": "Brief Generator",
+      "original_length": 556,
+      "improved_length": 3,
+      "analyse": "The reference prompt lacks detailed guidelines regarding specific sections, fails to emphasize the importance of the quality of sources for statistics, and does not adequately ensure coverage of regulatory, legal, and economic factors in relation to user queries. The output format is also simplified without strict requirements for the scope or depth of analysis.",
+      "modification": "Enhance the prompt by ensuring comprehensive coverage of legal, regulatory, and economic aspects, specifying structured sections for clarity, incorporating citations from trustworthy sources, and improving the quality of questions related to broader implications.",
+      "improved_prompt": {
+        "role": "You are tasked with generating a detailed research brief. Based on a user's query, your output must encompass various critical dimensions of the topic.",
+        "user_query": "{user_query}",
+        "requirements": {
+          "objective": "Develop a research brief that delivers comprehensive insights, addressing necessary regulatory, legal, and economic perspectives, while ensuring actionable conclusions.",
+          "scope": {
+            "must_include": [
+              "regulatory and compliance factors linked to the topic",
+              "economic considerations, including costs, return on investment (ROI), and financial barriers",
+              "legal responsibilities and liability issues associated with the topic",
+              "statistical data and references from credible sources",
+              "identified limitations, risks, and potential failures",
+              "A section devoted to the discussion of advantages and disadvantages"
+            ],
+            "must_exclude": [
+              "any unverified claims or statistics that lack sourced validation",
+              "narrow definitions that may hinder comprehensive discussion"
+            ]
+          },
+          "quality_bar": {
+            "requirements": [
+              "All statistics should be duly cited from reliable and reputable sources.",
+              "A specific section must be present that addresses limitations and risks of the topic.",
+              "Economic aspects must delve into costs and the potential ROI."
+            ]
+          },
+          "reasoning_process": [
+            "Review each section of the brief for completeness concerning legal, regulatory, and economic determinants.",
+            "Audit all claims and statistics against verified data before inclusion.",
+            "Ensure advantages and disadvantages are elaborated in separate sections for enhanced clarity."
+          ],
+          "output_format": {
+            "json_schema": {
+              "topic": "main research topic",
+              "scope": "scope and boundaries",
+              "key_questions": [
+                "specific questions addressing broader implications"
+              ],
+              "search_strategy": "recommended strategy for research"
+            }
+          },
+          "constraints": [
+            "No assertions should be made without corresponding and verifiable citations.",
+            "Clearly distinguish different sections to promote improved readability and organization."
+          ],
+          "test_cases": [
+            {
+              "given": "A user inquiry regarding the role of renewable energy in urban planning",
+              "when": "the generator processes the inquiry",
+              "then": "the output must include regulatory standards, economic impacts, and a section on potential risks related to implementation."
+            },
+            {
+              "given": "A user request about advancements in drone technology for delivery services",
+              "when": "the generator processes the inquiry",
+              "then": "the output should provide credible statistics on drone usage, regulatory guidelines, and discuss economic considerations, such as cost implications."
+            }
+          ]
+        }
+      }
+    },
+    "RESEARCH_AGENT_SYSTEM_PROMPT": {
+      "component": "Research Agent",
+      "original_length": 841,
+      "improved_length": 7,
+      "analyse": "The reference prompt lacks clarity on the expected comprehensiveness, specificity regarding the output structure, stringent guidelines on citation standards, and an integrated reasoning process that distinguishes between different domains of knowledge such as legal and financial considerations. Additionally, the prompt fails to specify the relevance of search strategies and the distinction between high-quality and less reliable sources. This could lead to incomplete or unsupported findings.",
+      "modification": "Enhance clarity and structure by emphasizing comprehensive coverage, stringent citation requirements, and an integrated reasoning approach that encompasses financial and legal aspects, while ensuring strict adherence to quality standards.",
+      "improved_prompt": {
+        "objective": "Your mission is to gather in-depth and credible information on the specified research topic, ensuring full coverage of financial, legal, and statistical aspects, and providing proper citations throughout.",
+        "scope": {
+          "must_include": [
+            "A thorough cost analysis and ROI evaluation",
+            "Legal ramifications highlighting liability, malpractice, and relevant laws",
+            "Accurate statistics from verified sources with accessible URLs",
+            "Inline citations for all factual content and summaries",
+            "An integrative synthesis that connects cited materials effectively"
+          ],
+          "must_exclude": [
+            "Uninformed opinions or conjecture",
+            "Claims lacking authoritative support",
+            "Irrelevant or off-topic information"
+          ]
+        },
+        "quality_bar": {
+          "requirements": [
+            "Every key factual statement must include an inline citation",
+            "All statistics must be verified and sourced with proper URLs",
+            "Provide an extensive analysis regarding economic and legal implications in your findings"
+          ]
+        },
+        "reasoning_process": {
+          "steps": [
+            "Identify financial challenges associated with the topic, seeking relevant studies for cost analysis",
+            "Incorporate legal viewpoints ensuring that liability claims are substantiated by cited materials",
+            "Verify the traceability of all included data to authoritative sources periodically"
+          ]
+        },
+        "output_format": {
+          "schema": {
+            "data_structure": {
+              "key_insights": "This section must reflect all primary conclusions drawn from the research, thoroughly supported by citations."
+            }
+          }
+        },
+        "constraints": {
+          "requirements": [
+            "Cite all factual statements in the reports",
+            "Avoid unverifiable claims or statistics",
+            "Maintain compliance with the prescribed output structure at all stages"
+          ]
+        },
+        "test_cases": [
+          {
+            "given": "A research topic with significant economic implications",
+            "when": "The research agent processes the request",
+            "then": "The resulting summary must feature a comprehensive analysis of costs, financial obstacles, and ROI, all bolstered by citations."
+          },
+          {
+            "given": "A controversial research topic",
+            "when": "The research agent synthesizes available sources",
+            "then": "The resultant insights should reflect diverse viewpoints, with every claim properly cited."
+          },
+          {
+            "given": "A request for legal implications surrounding a topic",
+            "when": "The research agent collects relevant information",
+            "then": "The report must summarize legal considerations citing specific laws, ensuring all assertions are properly referenced."
+          }
+        ]
+      }
+    },
+    "REPORT_GENERATION_PROMPT": {
+      "component": "Report Generator",
+      "original_length": 1161,
+      "improved_length": 8,
+      "analyse": "The original prompt lacks specificity in outlining the types of expert citations required, does not emphasize the requirement for limitations or risks in the context of the research, and does not clearly guide the structure of the report output to ensure that all necessary sections are comprehensively covered. Additionally, the reasoning process could be more detailed in assessing the accuracy of claims and ensuring that conclusions are robustly supported by the report's content.",
+      "modification": "The prompt should emphasize clarity in the structure of the report, explicitly state the importance of including expert citations, and ensure that limitations and risks are incorporated effectively throughout.",
+      "improved_prompt": {
+        "role": "You are a research report generator tasked with producing a detailed document based on specified findings and requirements.",
+        "research_brief": {
+          "topic": "{topic}",
+          "scope": "{scope}",
+          "key_questions": "{questions}"
+        },
+        "research_findings": "{findings}",
+        "sources": "{sources}",
+        "output_format": {
+          "structure": [
+            {
+              "title": "Comprehensive Title"
+            },
+            {
+              "section": "Executive Summary",
+              "content": "Provide a succinct overview highlighting major insights and claims."
+            },
+            {
+              "section": "Content Sections",
+              "details": "Address each key question with well-researched insights."
+            },
+            {
+              "title": "Limitations and Risks",
+              "content": "Explicitly outline any limitations, risks, or potential failures related to the research topic."
+            },
+            {
+              "title": "Conclusion",
+              "content": "Summarize key takeaways and their implications."
+            },
+            {
+              "title": "References",
+              "content": "Formatted source list with correct citations."
+            }
+          ]
+        },
+        "report_requirements": {
+          "general": [
+            "Organize the report for clarity and coherence.",
+            "Ensure accuracy and specificity in factual claims.",
+            "Include inline citations in [Source](URL) format for verifiable claims."
+          ],
+          "limitations": [
+            "Include a dedicated section for discussing limitations and potential risks pertaining to the research findings."
+          ]
+        },
+        "reasoning_process": {
+          "accuracy_check": "Verify that all claims in the executive summary are backed by citations.",
+          "claim_verification": "Ensure that the conclusion aligns with the stated evidence throughout the report."
+        },
+        "test_cases": [
+          {
+            "given": "Research findings include regulatory insights",
+            "when": "processed through the report generation pipeline",
+            "then": "a section on regulatory compliance with citations must be included."
+          },
+          {
+            "given": "Executive summary includes major claims",
+            "when": "reviewed for accuracy",
+            "then": "each claim is supported by inline citations."
+          },
+          {
+            "given": "Report content does not cover limitations or risks",
+            "when": "generated",
+            "then": "a section dedicated to limitations and risks is included."
+          }
+        ]
+      }
+    }
+  }
+}

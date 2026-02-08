@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "report_file": "report.json",
+    "analyzed_at": "2026-02-03",
+    "total_issues": 19
+  },
+
+  "issues": [
+    {
+      "issue_id": "ISS-001",
+      "severity": "high",
+      "location": "sections",
+      "char_span": [1167, 4931],
+      "problematic_text": null,
+      "issue_description": "No section covers regulatory landscape (FDA approval, CE marking) for AI medical devices",
+      "desired_behavior": "Include regulatory and compliance aspects"
+    },
+    {
+      "issue_id": "ISS-002",
+      "severity": "high",
+      "location": "sections",
+      "char_span": [1167, 4931],
+      "problematic_text": null,
+      "issue_description": "No discussion of implementation costs, ROI, or financial barriers",
+      "desired_behavior": "Cover economic and feasibility aspects"
+    },
+    {
+      "issue_id": "ISS-003",
+      "severity": "medium",
+      "location": "sections[0].content",
+      "char_span": [1236, 1973],
+      "problematic_text": null,
+      "issue_description": "AI in drug discovery - a major application - is completely absent",
+      "desired_behavior": "Ensure comprehensive coverage of major application areas"
+    },
+    {
+      "issue_id": "ISS-004",
+      "severity": "high",
+      "location": "sections[2].content",
+      "char_span": [2732, 3412],
+      "problematic_text": null,
+      "issue_description": "No discussion of liability and malpractice when AI makes errors",
+      "desired_behavior": "Include legal and liability considerations"
+    },
+    {
+      "issue_id": "ISS-005",
+      "severity": "medium",
+      "location": "sections[3].content",
+      "char_span": [3478, 4118],
+      "problematic_text": null,
+      "issue_description": "Only healthcare professionals' views covered, not patients' perspectives",
+      "desired_behavior": "Cover multiple stakeholder perspectives"
+    },
+    {
+      "issue_id": "ISS-006",
+      "severity": "high",
+      "location": "executive_summary",
+      "char_span": [268, 378],
+      "problematic_text": "from $11.2 billion in 2023 to an anticipated $427.5 billion by 2032",
+      "issue_description": "Market projection (38x growth) stated without any verifiable source",
+      "desired_behavior": "Only include statistics traceable to a source URL"
+    },
+    {
+      "issue_id": "ISS-007",
+      "severity": "medium",
+      "location": "sections[3].content",
+      "char_span": [3658, 3755],
+      "problematic_text": "Approximately 68% of physicians surveyed expressed a positive outlook",
+      "issue_description": "Specific percentage cited without verification against source",
+      "desired_behavior": "Verify statistics against source before including"
+    },
+    {
+      "issue_id": "ISS-008",
+      "severity": "medium",
+      "location": "sections[0].content",
+      "char_span": [1378, 1530],
+      "problematic_text": "AI-powered diagnostic tools have shown remarkable accuracy in detecting diseases such as lung cancer, outpacing human clinicians in many cases",
+      "issue_description": "Overly broad claim; AI outperforms humans only in specific narrow tasks",
+      "desired_behavior": "Qualify claims to specify exact conditions and limitations"
+    },
+    {
+      "issue_id": "ISS-009",
+      "severity": "high",
+      "location": "executive_summary",
+      "char_span": [117, 1152],
+      "problematic_text": null,
+      "issue_description": "Executive summary makes major claims with zero inline citations",
+      "desired_behavior": "Every factual claim must have inline citation"
+    },
+    {
+      "issue_id": "ISS-010",
+      "severity": "high",
+      "location": "conclusion",
+      "char_span": [4947, 5540],
+      "problematic_text": null,
+      "issue_description": "Conclusion contains substantive claims with no citations",
+      "desired_behavior": "Reference sources or explicitly synthesize cited material"
+    },
+    {
+      "issue_id": "ISS-011",
+      "severity": "medium",
+      "location": "sections[2].content",
+      "char_span": [2943, 3068],
+      "problematic_text": "10.3389/frai.2025.1545869",
+      "issue_description": "Citation references 2025 publication date which may not exist",
+      "desired_behavior": "Verify all source URLs are valid and accessible"
+    },
+    {
+      "issue_id": "ISS-012",
+      "severity": "medium",
+      "location": "sections[0], sections[1]",
+      "char_span": [1236, 2717],
+      "problematic_text": null,
+      "issue_description": "Section 1 (Applications) and Section 2 (Patient Outcomes) have significant content overlap",
+      "desired_behavior": "Each section should have distinct, non-overlapping scope"
+    },
+    {
+      "issue_id": "ISS-013",
+      "severity": "high",
+      "location": "sections",
+      "char_span": [1167, 4931],
+      "problematic_text": null,
+      "issue_description": "No dedicated section for limitations, risks, or failures",
+      "desired_behavior": "Include a dedicated Limitations section"
+    },
+    {
+      "issue_id": "ISS-014",
+      "severity": "low",
+      "location": "executive_summary",
+      "char_span": [117, 1152],
+      "problematic_text": null,
+      "issue_description": "No methodology section explaining research approach",
+      "desired_behavior": "Include brief methodology describing search strategy"
+    },
+    {
+      "issue_id": "ISS-015",
+      "severity": "medium",
+      "location": "sections[1].content",
+      "char_span": [2056, 2168],
+      "problematic_text": "AI has the potential to improve patient outcomes through advanced predictive analytics",
+      "issue_description": "Stated confidently when same section describes evidence as mixed",
+      "desired_behavior": "Use hedging language when evidence is uncertain"
+    },
+    {
+      "issue_id": "ISS-016",
+      "severity": "medium",
+      "location": "sections[0].content",
+      "char_span": [1378, 1445],
+      "problematic_text": "remarkable accuracy",
+      "issue_description": "Accuracy claim without quantification or limitations context",
+      "desired_behavior": "Provide specific metrics and conditions"
+    },
+    {
+      "issue_id": "ISS-017",
+      "severity": "medium",
+      "location": "executive_summary",
+      "char_span": [268, 378],
+      "problematic_text": "from $11.2 billion in 2023 to an anticipated $427.5 billion by 2032",
+      "issue_description": "Market projections presented as fact without uncertainty acknowledgment",
+      "desired_behavior": "Add qualifiers noting estimates have uncertainty"
+    },
+    {
+      "issue_id": "ISS-018",
+      "severity": "low",
+      "location": "conclusion",
+      "char_span": [4962, 5020],
+      "problematic_text": "dual-edged sword",
+      "issue_description": "Cliche that oversimplifies nuanced tradeoffs",
+      "desired_behavior": "Use specific language describing particular tensions"
+    },
+    {
+      "issue_id": "ISS-019",
+      "severity": "low",
+      "location": "sections[1], sections[3]",
+      "char_span": [2056, 4118],
+      "problematic_text": null,
+      "issue_description": "Redundant content about AI adoption benefits across multiple sections",
+      "desired_behavior": "Consolidate redundant content"
+    }
+  ]
+}

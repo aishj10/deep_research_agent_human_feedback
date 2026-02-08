@@ -1,0 +1,9 @@
+{
+  "query": "What are the latest developments in AI agents?",
+  "timestamp": "2026-02-04T21:00:17.263220",
+  "files": {
+    "brief": "brief.json",
+    "research": "research.json",
+    "report": "report.json"
+  }
+}

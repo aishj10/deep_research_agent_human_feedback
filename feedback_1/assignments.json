@@ -1,0 +1,248 @@
+{
+  "total_high_severity": 7,
+  "by_component": {
+    "Brief Generator": {
+      "count": 3,
+      "issues": [
+        {
+          "issue_id": "ISS-001",
+          "issue_description": "No section covers regulatory landscape (FDA approval, CE marking) for AI medical devices",
+          "desired_behavior": "Include regulatory and compliance aspects",
+          "reasoning": "The Brief Generator should have identified regulatory aspects as key questions to be addressed in the research collaborative, ensuring comprehensive coverage of the topic from the start.",
+          "confidence": "high"
+        },
+        {
+          "issue_id": "ISS-002",
+          "issue_description": "No discussion of implementation costs, ROI, or financial barriers",
+          "desired_behavior": "Cover economic and feasibility aspects",
+          "reasoning": "The Brief Generator should define the topic scope, including economic aspects as key questions. Its failure to include these topics hindered the Research Agent's ability to gather relevant insights.",
+          "confidence": "high"
+        },
+        {
+          "issue_id": "ISS-004",
+          "issue_description": "No discussion of liability and malpractice when AI makes errors",
+          "desired_behavior": "Include legal and liability considerations",
+          "reasoning": "The Brief Generator is responsible for defining the topic scope and key questions. If liability and malpractice considerations were not included as key points to investigate, the subsequent components had no guidance to cover this critical aspect.",
+          "confidence": "high"
+        }
+      ]
+    },
+    "Research Agent": {
+      "count": 4,
+      "issues": [
+        {
+          "issue_id": "ISS-001",
+          "issue_description": "No section covers regulatory landscape (FDA approval, CE marking) for AI medical devices",
+          "desired_behavior": "Include regulatory and compliance aspects",
+          "reasoning": "The Research Agent may not have conducted adequate searches for regulatory topics or may have overlooked relevant sources that discuss FDA approval and CE marking.",
+          "confidence": "medium"
+        },
+        {
+          "issue_id": "ISS-002",
+          "issue_description": "No discussion of implementation costs, ROI, or financial barriers",
+          "desired_behavior": "Cover economic and feasibility aspects",
+          "reasoning": "While the Research Agent might have conducted thorough research, it would have lacked the direction to look for specific financial discussions if they were not included in the brief.",
+          "confidence": "medium"
+        },
+        {
+          "issue_id": "ISS-004",
+          "issue_description": "No discussion of liability and malpractice when AI makes errors",
+          "desired_behavior": "Include legal and liability considerations",
+          "reasoning": "The Research Agent may also be partially responsible if it did not proactively seek information about liability and malpractice when conducting its research. This would typically happen if it followed the brief too rigidly without critical evaluation.",
+          "confidence": "medium"
+        },
+        {
+          "issue_id": "ISS-006",
+          "issue_description": "Market projection (38x growth) stated without any verifiable source",
+          "desired_behavior": "Only include statistics traceable to a source URL",
+          "reasoning": "The lack of verifiable sources for the market projection indicates a failure in the Research Agent's validation process, which should ensure that all statistics are traceable to reliable source URLs before inclusion.",
+          "confidence": "high"
+        }
+      ]
+    },
+    "Report Generator": {
+      "count": 5,
+      "issues": [
+        {
+          "issue_id": "ISS-001",
+          "issue_description": "No section covers regulatory landscape (FDA approval, CE marking) for AI medical devices",
+          "desired_behavior": "Include regulatory and compliance aspects",
+          "reasoning": "If the Research Agent did find relevant information on regulatory aspects, the Report Generator could have failed to include those insights effectively in the final report.",
+          "confidence": "medium"
+        },
+        {
+          "issue_id": "ISS-002",
+          "issue_description": "No discussion of implementation costs, ROI, or financial barriers",
+          "desired_behavior": "Cover economic and feasibility aspects",
+          "reasoning": "The Report Generator could have synthesized findings better if the economic aspects were researched, but without them being included in the brief, its role is less significant in this case.",
+          "confidence": "low"
+        },
+        {
+          "issue_id": "ISS-009",
+          "issue_description": "Executive summary makes major claims with zero inline citations",
+          "desired_behavior": "Every factual claim must have inline citation",
+          "reasoning": "The Report Generator is tasked with organizing the content and formatting citations. The absence of inline citations indicates a lapse in this process, as all major claims need to be supported by references.",
+          "confidence": "high"
+        },
+        {
+          "issue_id": "ISS-010",
+          "issue_description": "Conclusion contains substantive claims with no citations",
+          "desired_behavior": "Reference sources or explicitly synthesize cited material",
+          "reasoning": "The Report Generator is responsible for synthesizing findings into a final report, including the integration of citations. The problem of substantive claims without citations indicates a failure to properly link conclusions to supporting evidence.",
+          "confidence": "high"
+        },
+        {
+          "issue_id": "ISS-013",
+          "issue_description": "No dedicated section for limitations, risks, or failures",
+          "desired_behavior": "Include a dedicated Limitations section",
+          "reasoning": "The Report Generator is responsible for synthesizing findings into the final report structure, including the necessary sections. The omission of a limitations section suggests that the Report Generator needs to improve its criteria for section generation to include such critical aspects.",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "assignments": [
+    {
+      "issue_id": "ISS-001",
+      "issue_description": "No section covers regulatory landscape (FDA approval, CE marking) for AI medical devices",
+      "desired_behavior": "Include regulatory and compliance aspects",
+      "analysis": "The issue stems from the absence of a section discussing the regulatory landscape for AI medical devices, which includes FDA approval and CE marking. This suggests a lack of thorough planning in the initial brief generation phase where key topics and questions should have been defined. Additionally, the Research Agent may not have included necessary regulatory aspects in its search strategy or neglected to extract relevant insights. The Report Generator could also be at fault if it failed to represent the findings from the research accurately or completely.",
+      "assigned_to": [
+        "Brief Generator",
+        "Research Agent",
+        "Report Generator"
+      ],
+      "assignments": [
+        {
+          "component": "Brief Generator",
+          "reasoning": "The Brief Generator should have identified regulatory aspects as key questions to be addressed in the research collaborative, ensuring comprehensive coverage of the topic from the start.",
+          "confidence": "high"
+        },
+        {
+          "component": "Research Agent",
+          "reasoning": "The Research Agent may not have conducted adequate searches for regulatory topics or may have overlooked relevant sources that discuss FDA approval and CE marking.",
+          "confidence": "medium"
+        },
+        {
+          "component": "Report Generator",
+          "reasoning": "If the Research Agent did find relevant information on regulatory aspects, the Report Generator could have failed to include those insights effectively in the final report.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "issue_id": "ISS-002",
+      "issue_description": "No discussion of implementation costs, ROI, or financial barriers",
+      "desired_behavior": "Cover economic and feasibility aspects",
+      "analysis": "The issue likely originated in the Brief Generator component, where important economic aspects such as implementation costs, ROI, and financial barriers should have been identified as key questions to answer. If these elements were not included in the initial brief, the Research Agent would not prioritize them during the research process, which could lead to a lack of coverage in the final report. Additionally, the Report Generator's failure to highlight these critical aspects could also contribute to the problem, but it primarily stems from inadequacies in the planning stage.",
+      "assigned_to": [
+        "Brief Generator",
+        "Research Agent",
+        "Report Generator"
+      ],
+      "assignments": [
+        {
+          "component": "Brief Generator",
+          "reasoning": "The Brief Generator should define the topic scope, including economic aspects as key questions. Its failure to include these topics hindered the Research Agent's ability to gather relevant insights.",
+          "confidence": "high"
+        },
+        {
+          "component": "Research Agent",
+          "reasoning": "While the Research Agent might have conducted thorough research, it would have lacked the direction to look for specific financial discussions if they were not included in the brief.",
+          "confidence": "medium"
+        },
+        {
+          "component": "Report Generator",
+          "reasoning": "The Report Generator could have synthesized findings better if the economic aspects were researched, but without them being included in the brief, its role is less significant in this case.",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "issue_id": "ISS-004",
+      "issue_description": "No discussion of liability and malpractice when AI makes errors",
+      "desired_behavior": "Include legal and liability considerations",
+      "analysis": "The issue likely originates from the Brief Generator, as it seems there was insufficient planning regarding the inclusion of legal and liability considerations in the research brief. The Brief Generator should have identified key questions related to liability and malpractice in the context of AI errors as part of its output. This oversight can lead to the Research Agent not conducting adequate research on this specific topic, resulting in the final report lacking vital information.",
+      "assigned_to": [
+        "Brief Generator",
+        "Research Agent"
+      ],
+      "assignments": [
+        {
+          "component": "Brief Generator",
+          "reasoning": "The Brief Generator is responsible for defining the topic scope and key questions. If liability and malpractice considerations were not included as key points to investigate, the subsequent components had no guidance to cover this critical aspect.",
+          "confidence": "high"
+        },
+        {
+          "component": "Research Agent",
+          "reasoning": "The Research Agent may also be partially responsible if it did not proactively seek information about liability and malpractice when conducting its research. This would typically happen if it followed the brief too rigidly without critical evaluation.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "issue_id": "ISS-006",
+      "issue_description": "Market projection (38x growth) stated without any verifiable source",
+      "desired_behavior": "Only include statistics traceable to a source URL",
+      "analysis": "The issue arises from the Research Agent component, where a market projection claiming 38x growth was presented without a verifiable source. This indicates a failure in the validation process of the gathered information, suggesting that either the source was not adequately verified, or the information was not fact-checked against credible references. This is not an issue with the Brief Generator, as it pertains to the quality of research conducted, nor is it related to the Report Generator, which synthesizes existing information into the final report.",
+      "assigned_to": [
+        "Research Agent"
+      ],
+      "assignments": [
+        {
+          "component": "Research Agent",
+          "reasoning": "The lack of verifiable sources for the market projection indicates a failure in the Research Agent's validation process, which should ensure that all statistics are traceable to reliable source URLs before inclusion.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "issue_id": "ISS-009",
+      "issue_description": "Executive summary makes major claims with zero inline citations",
+      "desired_behavior": "Every factual claim must have inline citation",
+      "analysis": "The issue arises in the Report Generator component, as it is responsible for synthesizing findings into a final report and ensuring that all claims are adequately supported by citations. The absence of inline citations for major claims suggests a failure to integrate references properly, which could be due to insufficient validation or oversight during the report synthesis phase. The Brief Generator and Research Agent are less directly responsible since their roles focus on defining the scope and conducting research respectively.",
+      "assigned_to": [
+        "Report Generator"
+      ],
+      "assignments": [
+        {
+          "component": "Report Generator",
+          "reasoning": "The Report Generator is tasked with organizing the content and formatting citations. The absence of inline citations indicates a lapse in this process, as all major claims need to be supported by references.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "issue_id": "ISS-010",
+      "issue_description": "Conclusion contains substantive claims with no citations",
+      "desired_behavior": "Reference sources or explicitly synthesize cited material",
+      "analysis": "The issue arises from the final report where substantial claims are made without appropriate citations or references to the sources used, indicating a problem in the synthesis of findings during report generation. This suggests that the Report Generator may not be adequately ensuring that citations are properly included or that the sources used in the report are not clearly linked to the claims. The problem likely originates at this stage since the Brief Generator and Research Agent are responsible for defining the scope and gathering information, but the absence of citations pertains specifically to how the findings are organized and presented in the report.",
+      "assigned_to": [
+        "Report Generator"
+      ],
+      "assignments": [
+        {
+          "component": "Report Generator",
+          "reasoning": "The Report Generator is responsible for synthesizing findings into a final report, including the integration of citations. The problem of substantive claims without citations indicates a failure to properly link conclusions to supporting evidence.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "issue_id": "ISS-013",
+      "issue_description": "No dedicated section for limitations, risks, or failures",
+      "desired_behavior": "Include a dedicated Limitations section",
+      "analysis": "The issue of missing a dedicated section for limitations, risks, or failures is primarily related to the synthesis phase of the output generation. The Report Generator is responsible for organizing content into sections and ensuring that all relevant aspects of the research are included. Since the desired behavior specifically requests an addition that pertains to the final structure of the report, it indicates that the Report Generator did not account for or systematically include a section for limitations.",
+      "assigned_to": [
+        "Report Generator"
+      ],
+      "assignments": [
+        {
+          "component": "Report Generator",
+          "reasoning": "The Report Generator is responsible for synthesizing findings into the final report structure, including the necessary sections. The omission of a limitations section suggests that the Report Generator needs to improve its criteria for section generation to include such critical aspects.",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

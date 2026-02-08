@@ -1,0 +1,12 @@
+{
+  "topic": "Latest Developments in AI Agents",
+  "scope": "This research will focus on advancements in AI agent technologies within the last two years, particularly in areas such as natural language processing, autonomous systems, and their applications across various industries. The study will exclude older technologies and unrelated fields such as general AI research not specifically linked to agents.",
+  "key_questions": [
+    "What are the recent breakthroughs in natural language processing for AI agents?",
+    "How are AI agents being applied in real-world scenarios in 2023?",
+    "What ethical considerations are being discussed around the deployment of AI agents?",
+    "What advancements have been made in the autonomy and decision-making capabilities of AI agents?",
+    "How are companies integrating AI agents to improve operational efficiency?"
+  ],
+  "search_strategy": "1. Use academic databases such as Google Scholar, IEEE Xplore, and arXiv for peer-reviewed articles from 2022 to present. 2. Monitor industry news sources like TechCrunch, Wired, and MIT Technology Review for the latest AI agent developments. 3. Analyze conference proceedings from major AI and technology conferences such as NeurIPS and ICML for cutting-edge research. 4. Look for industry reports from analytics firms focusing on technology trends related to AI agents."
+}
